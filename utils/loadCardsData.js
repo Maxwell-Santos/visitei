@@ -41,7 +41,7 @@ export async function loadCardsData(url) {
           <div class="comentario">
             <div class="comentario-header">
               <img src="assets/max.jpg" alt="" class="perfil-comentario" loading="lazy">
-              <h4>this_maxwell</h4>
+              <h4>Maxwell</h4>
             </div>
             <p>${card.himComment}</p>
           </div>
@@ -109,7 +109,7 @@ export async function loadCardsByCategory(url) {
         <div class="comentario">
           <div class="comentario-header">
             <img src="../../assets/max.jpg" alt="" class="perfil-comentario" loading="lazy">
-            <h4>this_maxwell</h4>
+            <h4>Maxwell</h4>
           </div>
           <p>${card.himComment}</p>
         </div>

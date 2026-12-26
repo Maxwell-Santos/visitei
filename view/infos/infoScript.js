@@ -50,7 +50,7 @@ fetch(`../../routes/rotas.php/${category}/${idCard}`)
             <p>${card.herComment}</p>
           </div>
           <div>
-            <span><b>this_maxwell</b></span>
+            <span><b>Maxwell</b></span>
             <p>${card.himComment}</p>
           </div>
         </div>
